@@ -1,134 +1,147 @@
-# Агрегатор данных из REST API (Этап 1)
+# Многопоточный агрегатор данных из REST API
 
-Консольное Java-приложение, которое опрашивает три открытых REST API, приводит полученные данные к единой модели и сохраняет их в файл (JSON или CSV). Приложение умеет читать файл и выводить его на экран целиком или по конкретному источнику.
+Java-приложение на Spring Boot, которое периодически опрашивает три открытых REST API, преобразует ответы к общей модели `AggregatedRecord` и сохраняет результаты в JSON или CSV.
 
-## Используемые технологии
-* **Java 26** (`java.time`, `java.net.http.HttpClient`, record-классы)
-* **Maven** (система сборки, `maven-shade-plugin` для запускаемого jar)
-* **Jackson** (`jackson-databind`, `jackson-datatype-jsr310`) для разбора и записи JSON
-* **Apache Commons CSV** для чтения и записи CSV
-* **SLF4J + Logback** (логирование в консоль и в файл `logs/app.log`)
-* **Lombok** (`@Slf4j`, геттеры и сеттеры)
-* **Java NIO** (работа с файловой системой: `Files`, `Path`)
+## Используемые API
 
-## Выбранные API
+| Источник в приложении | API | Назначение | Параметры запроса из конфигурации |
+|---|---|---|---|
+| `weather` | [Open-Meteo](https://open-meteo.com/en/docs) | Текущая погода: температура, скорость ветра, влажность | `latitude`, `longitude`, `current` |
+| `crypto` | [CoinGecko](https://docs.coingecko.com/reference/coins-markets) | Рыночные данные криптовалют: цена, капитализация, изменение цены | `vs_currency`, `ids` |
+| `hackernews` | [Hacker News Algolia Search](https://hn.algolia.com/api) | Поиск публикаций: заголовок, автор, баллы, комментарии | `query`, `tags`, `hitsPerPage` |
 
-Каждое API принимает query-параметры, возвращает JSON с более чем 5 полями, и данные в нём меняются со временем. Параметры, указанные ниже, это значения по умолчанию, они заданы в классах `entities/request/*Api.java`. Ключи не нужны.
+Все три API возвращают JSON и принимают query-параметры. В `application.yml` для каждого источника заданы несколько различных наборов параметров, поэтому выполняются отдельные задачи опроса для каждой комбинации источника и параметров.
 
-1. **Open-Meteo (Погода)**, имя источника `weather`: `https://api.open-meteo.com/v1/forecast`
-    * Возвращает текущую погоду. В ответе вложенные объекты `current` и `current_units`.
-    * Параметры: `latitude` (`60.00`), `longitude` (`30.38`), `current` (`temperature_2m,wind_speed_10m,relative_humidity_2m`).
-    * Сохраняем (одна запись на запрос): `current.time`, `temperature_2m`, `wind_speed_10m`, `relative_humidity_2m`.
-2. **Hacker News Search, Algolia (Новости)**, имя источника `hackernews`: `https://hn.algolia.com/api/v1/search`
-    * Возвращает найденные посты. В ответе массив `hits[]`, а внутри него массив `_tags[]` и объект `_highlightResult`.
-    * Параметры: `query` (`java`), `tags` (`story`), `hitsPerPage` (`5`).
-    * Сохраняем (одна запись на каждый элемент `hits[]`): `created_at`, `title`, `author`, `points`, `num_comments`.
-3. **CoinGecko (Криптовалюты)**, имя источника `crypto`: `https://api.coingecko.com/api/v3/coins/markets`
-    * Возвращает массив объектов, по одному на монету, с ценой, капитализацией, объёмом торгов и другими показателями.
-    * Параметры: `vs_currency` (`usd`), `ids` (`bitcoin,ethereum`).
-    * Сохраняем (одна запись на монету): `last_updated`, `name`, `current_price`, `market_cap`, `price_change_percentage_24h`.
-    * У бесплатного доступа есть лимит запросов. При ответе 401 или 429 источник завершается ошибкой, остальные источники опрашиваются дальше.
+## Требования
 
-Все остальные поля ответов при разборе игнорируются.
-
-## Единая модель
-
-Ответы всех API превращаются в один вид записи `AggregatedRecord`:
-
-| Поле | Смысл |
-|---|---|
-| `source` | имя источника: `weather`, `hackernews`, `crypto` |
-| `params` | параметры, с которыми сделан запрос (`key=value&key=value`) |
-| `timestamp` | время данных (`Instant`, UTC) |
-| `values` | показатели, `Map<String, String>` |
-
-Ключи в `values`: у `weather` это `temperature`, `windSpeed`, `humidity`; у `hackernews` это `title`, `author`, `points`, `numComments`; у `crypto` это `coin`, `price`, `marketCap`, `change24h`. Записи всех источников лежат в одном файле и различаются полем `source`.
-
-## Архитектура
-
-Проект разделён на слои для соблюдения принципов ООП и разделения ответственности:
-* **Консоль** (`Main`, `SettingsParser`, `ConsolePrinter`): разбор аргументов командной строки, вывод на экран, коды завершения.
-* **Сборка** (`AppContext`): создаёт объекты, хранит их и передаёт зависимости через конструкторы.
-* **Ядро** (`Aggregator`): опрашивает выбранные источники, собирает записи, передаёт их в хранилище, читает файл и фильтрует по `source`.
-* **Источники** (`DataSource<T>` и реализации `OpenMeteoSource`, `HackerNewsSource`, `CoinGeckoSource`): запрос, разбор JSON в Response-record и маппинг в единую модель. Параметры запроса по умолчанию лежат в `*Api` (наследники `ApiForRequest`), форма ответа описана record-классами `*Response`.
-* **HTTP** (`HttpFetcher`, `HttpApiClient`): выполнение запросов, таймауты, проверка статуса, перевод ошибок в `ApiException`.
-* **Хранилище** (интерфейс `Storage` и реализации `JsonStorage`, `CsvStorage`).
-* **Единая модель** (`AggregatedRecord`).
-
-*Новый API добавляется созданием классов `*Api`, `*Response` и `*Source` (реализация `DataSource`) и одной строки `register(...)` в `AppFactory`, без изменения существующей логики.*
+- JDK 21 или новее;
+- Maven 3.9+;
+- доступ к интернету для обращения к внешним API.
 
 ## Сборка и запуск
 
-### Сборка проекта
+Из корневого каталога проекта:
+
 ```bash
 mvn clean package
+java -jar target/CourseworkOOP-1.0-SNAPSHOT.jar
 ```
-Результат: `target/app.jar` со всеми зависимостями.
 
-### Параметры командной строки
+Для запуска из Maven:
 
-| Параметр | Обязателен | Значения | Смысл |
-|---|---|---|---|
-| `--sources` | да, при опросе | `weather`, `hackernews`, `crypto` через запятую | какие API опрашивать |
-| `--fileType` | да | `json` или `csv` | формат файла |
-| `--writeType` | да, при опросе | `new` или `append` | создать новый файл или дозаписать в существующий |
-| `--outputFile` | нет | путь | файл для записи и чтения. По умолчанию `data.json` или `data.csv` по формату |
-| `--show` | нет | список источников через запятую (необязателен) | вывести содержимое файла. Без списка выводится всё |
-
-`--show` нельзя сочетать с `--sources` и `--writeType`. Для `--show` нужно указывать тот же `--fileType` и `--outputFile`, что и при записи.
-
-### Запуск проекта
-#### 1. Опрос API и сохранение в JSON (создать новый файл)
 ```bash
-java -jar target/app.jar --sources weather,hackernews,crypto --fileType json --writeType new
+mvn spring-boot:run
 ```
-#### 2. Опрос API и сохранение в CSV
+
+Приложение читает настройки из `src/main/resources/application.yml`. Параметры по умолчанию:
+
+```yaml
+poll:
+  n: 8                 # максимальное число одновременно выполняемых задач
+  t: 100               # задержка в секундах после завершения задачи до её повтора
+  file_type: json      # json или csv
+  output_file_name: data
+  write_type: new      # new или append
+```
+
+Путь к файлу строится из `output_file_name` и расширения, соответствующего `file_type` (например, `data.json`). `write_type: new` начинает с нового файла, `append` добавляет результаты к уже сохранённым.
+
+## REST API управления
+
+Базовый адрес при локальном запуске: `http://localhost:8080`.
+
+### Запустить опрос
+
+`POST /polling/start`
+
+Все поля тела необязательны. Неуказанные поля берутся из `application.yml`. Если `apiVariables` передан для источника, он заменяет конфигурационный список наборов параметров этого источника.
+
 ```bash
-java -jar target/app.jar --sources weather,crypto --fileType csv --writeType new
+curl -X POST http://localhost:8080/polling/start \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "n": 4,
+    "t": 30,
+    "fileType": "JSON",
+    "outputFileName": "result",
+    "writeType": "NEW",
+    "apiVariables": {
+      "weather": [
+        {"latitude": "52.52", "longitude": "13.41", "current": "temperature_2m,wind_speed_10m,relative_humidity_2m"},
+        {"latitude": "60.00", "longitude": "30.38", "current": "temperature_2m,wind_speed_10m,relative_humidity_2m"}
+      ],
+      "crypto": [
+        {"vs_currency": "usd", "ids": "bitcoin,ethereum"},
+        {"vs_currency": "eur", "ids": "bitcoin,ethereum"}
+      ],
+      "hackernews": [
+        {"query": "java", "tags": "story", "hitsPerPage": "5"},
+        {"query": "python", "tags": "story", "hitsPerPage": "5"}
+      ]
+    }
+  }'
 ```
-#### 3. Дозапись в существующий файл (режим APPEND)
+
+Успешный запуск возвращает HTTP 200 и перечень активированных источников. Повторный запуск уже работающего опроса возвращает HTTP 409.
+
+### Остановить опрос
+
+`POST /polling/stop`
+
 ```bash
-java -jar target/app.jar --sources weather --fileType json --writeType append
+curl -X POST http://localhost:8080/polling/stop
 ```
-#### 4. Свой путь к файлу
+
+### Получить состояние
+
+`GET /polling/status`
+
 ```bash
-java -jar target/app.jar --sources weather --fileType json --writeType new --outputFile results/weather.json
+curl http://localhost:8080/polling/status
 ```
-#### 5. Просмотр всего файла
+
+Возвращает `running`, `activeSources`, `n` и `t`.
+
+### Прочитать сохранённые данные
+
+`GET /data` — все записи.
+
+`GET /data?source=weather` — записи одного источника. Допустимые значения `source`: `weather`, `crypto`, `hackernews`.
+
 ```bash
-java -jar target/app.jar --show --fileType json
+curl http://localhost:8080/data
+curl 'http://localhost:8080/data?source=crypto'
 ```
-#### 6. Просмотр только определённых источников
+
+Неизвестный источник возвращает HTTP 400.
+
+## Архитектура
+
+- `entities/request` — описание адресов API, параметров по умолчанию и построение URL.
+- `http/HttpApiClient` и `http/HttpFetcher` — HTTP-вызовы и обработка сетевых ошибок.
+- `entities/response` — DTO ответов конкретных API.
+- `entities/agregate` — интерфейс `DataSource`, парсинг и преобразование ответов в общую модель `AggregatedRecord`.
+- `storage` — интерфейс `Storage`, реализации `JsonStorage` и `CsvStorage`, фабрика `StorgeFactory`. Методы чтения и записи синхронизированы.
+- `http/PollTask` — одна задача опроса одного источника с одним набором параметров; пишет события начала и окончания в лог.
+- `http/PollingScheduler` — управление периодическими задачами и пулом потоков; при завершении контекста выполняет остановку пула.
+- `service` — бизнес-логика запуска/остановки опроса и чтения данных.
+- `controller` — REST-контроллеры; бизнес-логика находится в сервисах.
+- `AppContext` — конфигурация и сборка компонентов приложения.
+
+## Тестирование и покрытие
+
+Запустить тесты:
+
 ```bash
-java -jar target/app.jar --show weather,crypto --fileType json
+mvn test
 ```
 
-## Формат файлов
+Проверить сборку и порог покрытия JaCoCo:
 
-JSON (массив записей):
-```json
-[ {
-  "source" : "weather",
-  "params" : "latitude=60.00&longitude=30.38&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
-  "timestamp" : "2026-11-12T10:00:00Z",
-  "values" : { "temperature" : "5.3", "windSpeed" : "12.1", "humidity" : "80" }
-} ]
+```bash
+mvn clean verify
 ```
 
-CSV: одна шапка `source,params,timestamp,values`. Колонка `values` хранится JSON-строкой, чтобы запятые и кавычки в данных (например, в заголовках постов) не ломали файл.
+Отчёт JaCoCo создаётся в `target/site/jacoco/index.html`. Проверка `verify` настроена на минимальное покрытие строк 70% для включённых в правило классов.
 
-В режиме `append` для JSON старый массив читается, к нему добавляются записи, и файл записывается заново. Для CSV строки дописываются в конец, шапка пишется только в новый или пустой файл.
-
-## Логирование
-
-Каждый опрос источника логируется двумя строками:
-
-```
-10:00:03.120 INFO  Aggregator - [START] weather
-10:00:03.415 INFO  Aggregator - [END] weather OK records=1
-```
-
-Кроме этого логируются HTTP-запросы (адрес, статус, время в миллисекундах) и операции с файлами.
-
-## Обработка ошибок
-При неверных аргументах программа выводит понятную ошибку валидации и завершается с кодом 1. Если внешнее API недоступно, агрегатор логирует ошибку и продолжает опрос остальных источников. Если не удалось получить данные ни от одного источника, файл не изменяется, а код завершения равен 1.
+Тесты используют JUnit 5 и Mockito. Внешние REST API не вызываются: `HttpFetcher` подменяется моками. Проверяются парсинг и маппинг всех трёх источников, JSON/CSV-хранилища, фабрика хранилищ, сервисы, планировщик, обработка ошибок HTTP и REST-эндпоинты через MockMvc. Для многопоточного сценария применяется `CountDownLatch`, а не одиночный `Thread.sleep()`.
