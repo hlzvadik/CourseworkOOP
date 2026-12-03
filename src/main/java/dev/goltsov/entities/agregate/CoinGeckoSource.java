@@ -44,7 +44,7 @@ public class CoinGeckoSource implements DataSource<CoinGeckoResponse> {
     @Override
     public CoinGeckoResponse parse(String json) {
         try {
-            return new CoinGeckoResponse(mapper.readValue(json, new TypeReference<List<CoinGeckoResponse.Coin>>() {}));
+            return new CoinGeckoResponse(mapper.readValue(json, new TypeReference<>() {}));
         } catch (JsonProcessingException e) {
             throw new ApiException("Bad crypto response", e);
         }

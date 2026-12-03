@@ -1,0 +1,20 @@
+poll:
+  n: 8
+  t: 100
+  file_type: json
+  output_file_name: data
+  write_type: new
+
+  api_variables:
+    weather:
+      - { latitude: "60.00", longitude: "30.38", current: "temperature_2m,wind_speed_10m,relative_humidity_2m" }   #SPB
+      - { latitude: "52.52", longitude: "13.41", current: "temperature_2m,wind_speed_10m,relative_humidity_2m" }   #Berlin
+      - { latitude: "55.75", longitude: "37.62", current: "temperature_2m,wind_speed_10m,relative_humidity_2m" }   #Moscow
+    crypto:
+      - { vs_currency: "usd", ids: "bitcoin,ethereum" }
+      - { vs_currency: "eur", ids: "bitcoin,ethereum" }
+      - { vs_currency: "usd", ids: "solana,dogecoin" }
+    hackernews:
+      - { query: "java",        tags: "story", hitsPerPage: "5" }
+      - { query: "python",      tags: "story", hitsPerPage: "5" }
+      - { query: "spring boot", tags: "story", hitsPerPage: "5" }

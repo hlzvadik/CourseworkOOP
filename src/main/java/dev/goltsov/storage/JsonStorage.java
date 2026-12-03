@@ -4,7 +4,7 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import dev.goltsov.entities.agregate.AggregatedRecord;
 import dev.goltsov.exception.StorageException;
-import dev.goltsov.settings.WriteType;
+import dev.goltsov.properties.WriteType;
 import lombok.extern.slf4j.Slf4j;
 
 import java.io.IOException;
@@ -24,7 +24,7 @@ public class JsonStorage implements Storage {
     }
 
     @Override
-    public void save(List<AggregatedRecord> records, WriteType writeType) {
+    public synchronized void save(List<AggregatedRecord> records, WriteType writeType) {
         List<AggregatedRecord> all = new ArrayList<>();
         if (writeType == WriteType.APPEND) {
             all.addAll(readAll());
@@ -43,12 +43,12 @@ public class JsonStorage implements Storage {
     }
 
     @Override
-    public List<AggregatedRecord> readAll() {
+    public synchronized List<AggregatedRecord> readAll() {
         try {
             if (!Files.exists(path) || Files.size(path) == 0) {
                 return new ArrayList<>();
             }
-            List<AggregatedRecord> result = objectMapper.readValue(path.toFile(), new TypeReference<List<AggregatedRecord>>() {});
+            List<AggregatedRecord> result = objectMapper.readValue(path.toFile(), new TypeReference<>() {});
             log.info("Read {} records from {}", result.size(), path);
             return result;
         } catch (IOException e) {

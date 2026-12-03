@@ -1,4 +1,4 @@
-package dev.goltsov.settings;
+package dev.goltsov.properties;
 
 public enum FileType {
     CSV,

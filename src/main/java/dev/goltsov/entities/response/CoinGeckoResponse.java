@@ -9,7 +9,7 @@ import java.util.List;
 @JsonIgnoreProperties(ignoreUnknown = true)
 public record CoinGeckoResponse(List<Coin> coins) implements Response {
     @JsonIgnoreProperties(ignoreUnknown = true)
-    public static record Coin(
+    public record Coin(
             String name,
             BigDecimal current_price,
             BigDecimal market_cap,

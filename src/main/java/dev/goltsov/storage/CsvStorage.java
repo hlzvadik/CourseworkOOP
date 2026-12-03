@@ -4,7 +4,7 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import dev.goltsov.entities.agregate.AggregatedRecord;
 import dev.goltsov.exception.StorageException;
-import dev.goltsov.settings.WriteType;
+import dev.goltsov.properties.WriteType;
 import org.apache.commons.csv.CSVFormat;
 import org.apache.commons.csv.CSVParser;
 import org.apache.commons.csv.CSVPrinter;
@@ -22,7 +22,6 @@ import java.time.Instant;
 import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 
 @Slf4j
 public class CsvStorage implements Storage {
@@ -37,7 +36,7 @@ public class CsvStorage implements Storage {
     }
 
     @Override
-    public void save(List<AggregatedRecord> records, WriteType writeType) {
+    public synchronized void save(List<AggregatedRecord> records, WriteType writeType) {
         try {
             Path parent = path.toAbsolutePath().getParent();
             if (parent != null) {
@@ -70,7 +69,7 @@ public class CsvStorage implements Storage {
     }
 
     @Override
-    public List<AggregatedRecord> readAll() {
+    public synchronized List<AggregatedRecord> readAll() {
         List<AggregatedRecord> result = new ArrayList<>();
         try {
             if (!Files.exists(path) || Files.size(path) == 0) {
@@ -86,7 +85,7 @@ public class CsvStorage implements Storage {
                             row.get("source"),
                             row.get("params"),
                             Instant.parse(row.get("timestamp")),
-                            mapper.readValue(row.get("values"), new TypeReference<Map<String, String>>() {
+                            mapper.readValue(row.get("values"), new TypeReference<>() {
                             })));
                 }
             }

@@ -12,61 +12,37 @@ import dev.goltsov.entities.request.HackerNewsApi;
 import dev.goltsov.entities.request.OpenMeteoApi;
 import dev.goltsov.http.HttpApiClient;
 import dev.goltsov.http.HttpFetcher;
-import dev.goltsov.settings.Settings;
-import dev.goltsov.storage.CsvStorage;
-import dev.goltsov.storage.JsonStorage;
-import dev.goltsov.storage.Storage;
-import lombok.Getter;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 
-import java.nio.file.Path;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.concurrent.ScheduledThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
-@Getter
+@Configuration
 public class AppContext {
 
-    private final Settings settings;
-    private final ObjectMapper objectMapper;
-    private final HttpApiClient httpApiClient;
-    private final HttpFetcher httpFetcher;
-    private final Storage storage;
-    private final Map<String, DataSource<?>> sources;
-    private final Aggregator aggregator;
-
-    public AppContext(Settings settings) {
-        this.settings = settings;
-        this.objectMapper = createMapper();
-        this.httpApiClient = createHttpApiClient();
-        this.httpFetcher = createHttpFetcher(this.httpApiClient);
-        this.storage = createStorage(this.settings, this.objectMapper);
-        this.sources = createSources(this.httpFetcher, this.objectMapper);
-        this.aggregator = createAggregator(sources, objectMapper, settings);
-    }
-
-    private ObjectMapper createMapper() {
+    @Bean
+    public ObjectMapper createMapper() {
         ObjectMapper mapper = new ObjectMapper();
         mapper.registerModule(new JavaTimeModule());
         mapper.disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS);
         return mapper;
     }
 
-    private HttpApiClient createHttpApiClient() {
+    @Bean
+    public HttpApiClient createHttpApiClient() {
         return new HttpApiClient();
     }
 
-    private HttpFetcher createHttpFetcher(HttpApiClient httpApiClient) {
+    @Bean
+    public HttpFetcher createHttpFetcher(HttpApiClient httpApiClient) {
         return new HttpFetcher(httpApiClient);
     }
 
-    private Storage createStorage(Settings settings, ObjectMapper mapper) {
-        Path path = Path.of(settings.getOutputFile());
-        return switch (settings.getFileType()) {
-            case JSON -> new JsonStorage(mapper, path);
-            case CSV -> new CsvStorage(mapper, path);
-        };
-    }
-
-    private Map<String, DataSource<?>> createSources(HttpFetcher httpFetcher, ObjectMapper objectMapper) {
+    @Bean(name = "sources")
+    public Map<String, DataSource<?>> createSources(HttpFetcher httpFetcher, ObjectMapper objectMapper) {
         Map<String, DataSource<?>> sources = new LinkedHashMap<>();
         register(sources, new OpenMeteoSource(httpFetcher, objectMapper, new OpenMeteoApi()));
         register(sources, new HackerNewsSource(httpFetcher, objectMapper, new HackerNewsApi()));
@@ -74,8 +50,13 @@ public class AppContext {
         return sources;
     }
 
-    private Aggregator createAggregator(Map<String, DataSource<?>> sources, ObjectMapper objectMapper, Settings settings) {
-        return new Aggregator(sources, createStorage(settings, objectMapper));
+    @Bean(destroyMethod = "")
+    public ScheduledThreadPoolExecutor createScheduledThreadPoolExecutor() {
+        ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = new ScheduledThreadPoolExecutor(1);
+        scheduledThreadPoolExecutor.setRemoveOnCancelPolicy(true);
+        scheduledThreadPoolExecutor.setKeepAliveTime(1, TimeUnit.SECONDS);
+        scheduledThreadPoolExecutor.allowCoreThreadTimeOut(true);
+        return scheduledThreadPoolExecutor;
     }
 
     private void register(Map<String, DataSource<?>> sources, DataSource<?> source) {
