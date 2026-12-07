@@ -53,7 +53,6 @@ class PollingServiceTest {
     @Test
     void rejectsInvalidLimitsAndUnknownSources() {
         assertThrows(InvalidRequestException.class, () -> service.start(new PollProperties(0, 5, null, null, null, null)));
-        assertThrows(InvalidRequestException.class, () -> service.start(new PollProperties(1, 0, null, null, null, null)));
         assertThrows(InvalidRequestException.class, () -> service.start(new PollProperties(1, 1, null, null, null, Map.of("missing", List.of(Map.of("x", "y"))))));
     }
 

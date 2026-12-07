@@ -15,10 +15,7 @@ import lombok.Getter;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 @Component
@@ -63,7 +60,7 @@ public class PollingService {
         );
 
         if (pollProperties.n() < 1) throw new InvalidRequestException("Count thread must greater or equals 1");
-        if (pollProperties.t() < 1) throw new InvalidRequestException("Time of delay must greater or equals 1");
+        if (pollProperties.t() < 0) throw new InvalidRequestException("Time of delay must greater or equals 0");
 
         Map<DataSource<?>, List<Map<String, String>>> newSources = new LinkedHashMap<>();
         for (Map.Entry<String, List<Map<String, String>>> source : pollProperties.apiVariables().entrySet()) {
@@ -73,6 +70,9 @@ public class PollingService {
             if (sets == null || sets.isEmpty()) sets = pollProperties.apiVariables().get(source.getKey());
             if (sets == null || sets.isEmpty())
                 throw new InvalidRequestException("No parameter sets for source: " + source.getKey());
+            if (pollProperties.t() != 0) {
+                sets = new HashSet<>(sets).stream().toList();
+            }
             newSources.put(sources.get(source.getKey()), sets);
         }
 

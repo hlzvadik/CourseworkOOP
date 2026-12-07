@@ -23,7 +23,11 @@ public class PollingScheduler {
     public synchronized void start(List<? extends Runnable> tasks, int n, int t) {
         scheduledThreadPoolExecutor.setCorePoolSize(n);
         for (Runnable task: tasks) {
-            futures.add(scheduledThreadPoolExecutor.scheduleWithFixedDelay(task, 0, t, TimeUnit.SECONDS));
+            if (t != 0) {
+                futures.add(scheduledThreadPoolExecutor.scheduleWithFixedDelay(task, 0, t, TimeUnit.SECONDS));
+            } else {
+                futures.add(scheduledThreadPoolExecutor.scheduleWithFixedDelay(task, 0, 1, TimeUnit.MILLISECONDS));
+            }
         }
     }
 

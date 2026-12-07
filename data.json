@@ -1,48 +1,1531 @@
 [ {
   "source" : "weather",
-  "params" : "latitude=55.75&longitude=37.62&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
-  "timestamp" : "2026-12-02T20:00:00Z",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
   "values" : {
-    "temperature" : "-4.3",
-    "windSpeed" : "5.0",
-    "humidity" : "91"
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
   }
 }, {
   "source" : "weather",
   "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
-  "timestamp" : "2026-12-02T20:00:00Z",
+  "timestamp" : "2026-12-07T09:45:00Z",
   "values" : {
-    "temperature" : "1.9",
-    "windSpeed" : "15.5",
-    "humidity" : "93"
-  }
-}, {
-  "source" : "crypto",
-  "params" : "vs_currency=usd&ids=bitcoin&vs_currencies=usd",
-  "timestamp" : "2026-12-02T20:05:56Z",
-  "values" : {
-    "coin" : "Bitcoin",
-    "price" : "59690",
-    "marketCap" : "1201159386769",
-    "change24h" : "-1.31125"
-  }
-}, {
-  "source" : "crypto",
-  "params" : "vs_currency=usd&ids=ethereum&vs_currencies=usd",
-  "timestamp" : "2026-12-02T20:05:56Z",
-  "values" : {
-    "coin" : "Ethereum",
-    "price" : "1676.19",
-    "marketCap" : "204965388838",
-    "change24h" : "-0.60781"
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
   }
 }, {
   "source" : "weather",
-  "params" : "latitude=55.75&longitude=37.62&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
-  "timestamp" : "2026-12-02T20:00:00Z",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
   "values" : {
-    "temperature" : "-4.3",
-    "windSpeed" : "5.0",
-    "humidity" : "91"
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
+  }
+}, {
+  "source" : "weather",
+  "params" : "latitude=59.93&longitude=30.31&current=temperature_2m,wind_speed_10m,relative_humidity_2m",
+  "timestamp" : "2026-12-07T09:45:00Z",
+  "values" : {
+    "temperature" : "3.7",
+    "windSpeed" : "18.7",
+    "humidity" : "87"
   }
 } ]
